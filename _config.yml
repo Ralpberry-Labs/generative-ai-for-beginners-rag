@@ -1,0 +1,6 @@
+title: "Generative AI for Beginners: RAG in 10 Lessons with Runnable Python"
+description: "Generative AI for beginners, RAG edition: 10 lessons on retrieval-augmented generation with runnable, dependency-free Python - chunking, BM25, embeddings, vector and hybrid search, reranking, grounded prompts, local LLMs with Ollama, and evaluation."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

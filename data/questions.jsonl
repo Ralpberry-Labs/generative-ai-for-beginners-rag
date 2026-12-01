@@ -1,0 +1,12 @@
+{"question": "How much does Pro cost per year?", "answer_contains": ["40"], "source": "03-pricing.md"}
+{"question": "How long does Lumen keep old versions of a note on the free plan?", "answer_contains": ["7 days"], "source": "04-version-history.md"}
+{"question": "Can support recover my notes if I forget my password?", "answer_contains": ["recovery key"], "source": "05-security.md"}
+{"question": "What happens when I edit the same note on two devices while offline?", "answer_contains": ["Conflict copy"], "source": "02-sync.md"}
+{"question": "Which formats can I export notes to?", "answer_contains": ["PDF"], "source": "06-import-export.md"}
+{"question": "How many people can edit a shared notebook?", "answer_contains": ["10"], "source": "07-sharing.md"}
+{"question": "Does Lumen support SMS codes for 2FA?", "answer_contains": ["SMS"], "source": "05-security.md"}
+{"question": "Can I get a refund on a monthly plan?", "answer_contains": ["not refunded"], "source": "03-pricing.md"}
+{"question": "What is the attachment size limit on Pro?", "answer_contains": ["250 MB"], "source": "02-sync.md"}
+{"question": "How long do deleted notes stay in the trash?", "answer_contains": ["30 days"], "source": "04-version-history.md"}
+{"question": "What shortcut opens the command palette?", "answer_contains": ["Ctrl+K"], "source": "01-getting-started.md"}
+{"question": "Search feels slow in my huge notebook, what can I do?", "answer_contains": ["Search index"], "source": "08-troubleshooting.md"}

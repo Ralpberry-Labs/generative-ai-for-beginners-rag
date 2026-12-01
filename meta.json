@@ -1,0 +1,5 @@
+{
+  "description": "Generative AI for beginners, RAG edition: 10 lessons on retrieval-augmented generation with runnable, dependency-free Python - chunking, BM25, embeddings, vector and hybrid search, reranking, grounded prompts, local LLMs with Ollama, and evaluation.",
+  "topics": ["generative-ai-for-beginners", "generative-ai", "rag", "retrieval-augmented-generation", "llm", "embeddings", "vector-search", "bm25", "beginners", "tutorial", "python", "ollama", "ai-course"],
+  "pages": true
+}
